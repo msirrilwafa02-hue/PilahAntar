@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "PilahAntar",
+  "short_name": "PilahAntar",
+  "description": "Jual sampah terpilah dari rumah. Dijemput petugas, ditimbang terbuka, dibayar transparan. (Prototipe simulasi)",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F1EA",
+  "theme_color": "#214228",
+  "categories": ["utilities", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/hp.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Beranda di HP" },
+    { "src": "screenshots/laptop.png", "sizes": "1920x1080", "type": "image/png", "form_factor": "wide", "label": "Beranda di laptop" }
+  ]
+}

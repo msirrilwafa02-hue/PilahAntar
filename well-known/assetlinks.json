@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "id.pilahantar.app",
+        "sha256_cert_fingerprints": ["93:F2:6B:2B:E7:37:8D:88:21:C3:F3:59:7E:64:37:01:36:90:9C:89:3D:1F:E8:5E:43:A8:65:61:81:AD:0E:AB"]
+      }
+    }]
